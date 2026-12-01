@@ -1,0 +1,30 @@
+{
+  "model_type": "xgboost",
+  "data": "synthetic (reproducible, seed=42) - NOT real bank fraud data",
+  "train_rows": 6400,
+  "test_rows": 1600,
+  "fraud_rate": 0.164,
+  "accuracy": 0.9625,
+  "precision": 0.955,
+  "recall": 0.8092,
+  "f1": 0.876,
+  "roc_auc": 0.9247,
+  "confusion_matrix": {
+    "tn": 1328,
+    "fp": 10,
+    "fn": 50,
+    "tp": 212
+  },
+  "feature_importance": {
+    "sim_swap_recent": 0.2022,
+    "new_device": 0.1605,
+    "pin_reset_recent": 0.0992,
+    "amount_ratio": 0.0569,
+    "amount_zscore": 0.0366,
+    "new_payee": 0.2839,
+    "unusual_location": 0.0293,
+    "velocity_24h": 0.0528,
+    "mule_connection": 0.0583,
+    "night_hour": 0.0205
+  }
+}
